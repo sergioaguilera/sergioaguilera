@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello there 👋🤖
+  I'm Sergio Aguilera from Mexico, Unemployed 💔.  
+  *Frontend developer, TTRPG Enthusiast and Animal Lover.*  
+  Im currently learning Python.  
+  If you had any propposal or just wanna talk [here is my mail](mailto:sergio.aaguilera@gmail.com)  
 
 <!--
 **sergioaguilera/sergioaguilera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
